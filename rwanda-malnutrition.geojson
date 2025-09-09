@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province": "Northern Province",
+        "stunting_rate": 42.3,
+        "priority": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [30.0, -1.5]
+      }
+    }
+  ]
+}
